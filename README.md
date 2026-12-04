@@ -1,16 +1,18 @@
-## SCOREBOARD SUPPORT
+# SCOREBOARD SUPPORT
 
-### 環境
+## 環境
 
 マインクラフト統合版、ScriptApi で使用できるライブラリです。
 
----
-
 ## 注意点
 
-## manifest.json にある entry 欄には、自分のファイル名ではなく、"entry": "scripts/dist/bundle.js" となるように書いてください
+manifest.json にある entry 欄には、自分のファイル名ではなく、"entry": "scripts/dist/bundle.js" となるように書いてください
 
-### 実行方法
+## 使用言語等
+
+JavaScript、@minecraft/serverで制作しようと考えました。
+
+## 実行方法
 
 - 初めての場合 <br>
 
@@ -58,9 +60,7 @@
   npm run build
   ```
 
----
-
-### 使用例
+## 使用例
 
 ```js
 score.add_score('apple', player, 5);
@@ -72,17 +72,17 @@ score.get_score('banana', player);
 ```
 player の banana スコアの数値を取得
 
----
-
-### 内容
+## 内容
 
 - スコアボードの値の取得 get_score
 - 値の増加 add_score
 - 値の設定 set_score
 - オブジェクトの作成 create_score
 
----
+## 制作背景
 
-### 更新日
+ScriptAPIで制作している際にスコアボードの操作が少し難しく、もっと簡単に操作できるようにしたいと考え、制作しました。
 
-2026/11/21
+## 更新日
+
+2026/12/04
