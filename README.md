@@ -10,7 +10,7 @@ manifest.json にある entry 欄には、自分のファイル名ではなく�
 
 ## 使用言語等
 
-JavaScript、@minecraft/serverで制作しようと考えました。
+JavaScript、@minecraft/serverで制作しました。
 
 ## 実行方法
 
